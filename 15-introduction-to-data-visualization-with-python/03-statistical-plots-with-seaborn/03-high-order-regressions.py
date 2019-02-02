@@ -29,3 +29,5 @@ sns.regplot(x='weight', y='mpg', data=auto, scatter=None, order=2, color='green'
 # Add a legend and display the plot
 plt.legend(loc='upper right')
 plt.show()
+
+# 2026-06-09 update
