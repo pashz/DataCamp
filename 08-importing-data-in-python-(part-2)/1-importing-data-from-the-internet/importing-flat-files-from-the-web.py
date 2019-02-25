@@ -15,3 +15,5 @@ df = pd.read_csv('winequality-red.csv', sep=';')
 print(df.head())
 
 # 2026-06-09 update
+
+# 2026-06-09 update
