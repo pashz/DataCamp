@@ -11,3 +11,5 @@ Possible Answers
 -China has both a lower GDP per capita and low expectancy compared to India.
 '''
 # The countries in blue, corresponding to Africa, have both low life expectancy and a low GDP per capita.
+
+# 2026-06-09
