@@ -48,3 +48,5 @@ AR_object2 = ArmaProcess(ar2, ma2)
 simulated_data_2 = AR_object2.generate_sample(nsample=1000)
 plt.plot(simulated_data_2)
 plt.show()
+
+# 2026-06-09 update
