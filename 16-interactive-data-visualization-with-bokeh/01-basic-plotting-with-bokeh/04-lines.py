@@ -27,3 +27,5 @@ p.line(date, price)
 # Specify the name of the output file and show the result
 output_file('line.html')
 show(p)
+
+# 2026-06-09 update
