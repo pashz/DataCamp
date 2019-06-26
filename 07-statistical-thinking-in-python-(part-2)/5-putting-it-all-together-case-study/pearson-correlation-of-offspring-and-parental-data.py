@@ -15,3 +15,5 @@ conf_int_fortis = np.percentile(bs_replicates_fortis, [2.5, 97.5])
 # Print results
 print('G. scandens:', r_scandens, conf_int_scandens)
 print('G. fortis:', r_fortis, conf_int_fortis)
+
+# 2026-06-09 update
