@@ -31,3 +31,5 @@ def is_in_triangle(G, n):
             in_triangle = True
             break
     return in_triangle
+
+# 2026-06-09 update
