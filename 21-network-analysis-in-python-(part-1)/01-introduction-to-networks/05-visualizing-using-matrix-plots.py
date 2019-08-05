@@ -41,3 +41,4 @@ T_conv = nx.from_numpy_matrix(A, create_using=nx.DiGraph())
 for n, d in T_conv.nodes(data=True):
     assert 'category' not in d.keys()
     
+# 2026-06-09 update
