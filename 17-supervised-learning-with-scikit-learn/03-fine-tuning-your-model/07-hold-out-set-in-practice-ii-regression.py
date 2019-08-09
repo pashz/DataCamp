@@ -82,3 +82,5 @@ mse = mean_squared_error(y_test, y_pred)
 print("Tuned ElasticNet l1 ratio: {}".format(gm_cv.best_params_))
 print("Tuned ElasticNet R squared: {}".format(r2))
 print("Tuned ElasticNet MSE: {}".format(mse))
+
+# 2026-06-09 update
