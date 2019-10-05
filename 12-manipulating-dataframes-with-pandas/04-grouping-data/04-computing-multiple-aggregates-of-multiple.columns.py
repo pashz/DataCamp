@@ -29,3 +29,5 @@ print(aggregated.loc[:, ('age','max')])
 
 # Print the median fare in each class
 print(aggregated.loc[:, ('fare','median')])
+
+# 2026-06-09 update
