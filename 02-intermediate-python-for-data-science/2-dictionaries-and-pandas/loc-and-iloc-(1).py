@@ -35,3 +35,5 @@ print(cars.loc['JAP'])
 
 # Print out observations for Australia and Egypt
 print(cars.loc[['AUS', 'EG']])
+
+# 2026-06-09
