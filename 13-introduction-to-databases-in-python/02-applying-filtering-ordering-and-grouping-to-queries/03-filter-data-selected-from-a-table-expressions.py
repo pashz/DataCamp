@@ -20,3 +20,5 @@ stmt = stmt.where(census.columns.state.in_(states))
 # Loop over the ResultProxy and print the state and its population in 2000
 for result in connection.execute(stmt):
     print(result.state, result.pop2000)
+
+# 2026-06-09 update
