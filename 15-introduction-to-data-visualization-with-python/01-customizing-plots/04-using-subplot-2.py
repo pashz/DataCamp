@@ -63,3 +63,5 @@ plt.title('Education')
 # Improve the spacing between subplots and display them
 plt.tight_layout()
 plt.show()
+
+# 2026-06-09 update
