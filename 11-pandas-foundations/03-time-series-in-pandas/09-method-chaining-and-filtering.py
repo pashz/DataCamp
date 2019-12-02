@@ -28,3 +28,5 @@ daily_departures = dallas.resample('D').sum()
 # Generate the summary statistics for daily Dallas departures: stats
 stats = daily_departures.describe()
 
+
+# 2026-06-09 update
