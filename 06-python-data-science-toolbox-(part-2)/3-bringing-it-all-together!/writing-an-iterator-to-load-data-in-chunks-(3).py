@@ -53,3 +53,5 @@ df_pop_ceb['Total Urban Population'] = [int(tup[0] * tup[1] * 0.01) for tup in p
 # Plot urban population data
 df_pop_ceb.plot(kind='scatter', x='Year', y='Total Urban Population')
 plt.show()
+
+# 2026-06-09 update
