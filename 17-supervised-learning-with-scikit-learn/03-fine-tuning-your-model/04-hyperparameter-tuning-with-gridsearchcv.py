@@ -55,3 +55,5 @@ logreg_cv.fit(X, y)
 # Print the tuned parameters and score
 print("Tuned Logistic Regression Parameters: {}".format(logreg_cv.best_params_)) 
 print("Best score is {}".format(logreg_cv.best_score_))
+
+# 2026-06-09 update
