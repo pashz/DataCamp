@@ -16,3 +16,5 @@ degrees = [len(list(T.neighbors(n))) for n in T.nodes()]
 
 # Print the degrees
 print(degrees)
+
+# 2026-06-09 update
