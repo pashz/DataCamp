@@ -16,3 +16,5 @@ Possible Answers
 -An actual repeat of the measurements.
 '''
 # A single value of a statistic computed from a bootstrap sample.
+
+# 2026-06-09 update
