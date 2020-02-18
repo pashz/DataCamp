@@ -25,3 +25,5 @@ life_by_region = life.groupby(regions['region'])
 
 # Print the mean over the '2010' column of life_by_region
 print(life_by_region['2010'].mean())
+
+# 2026-06-09 update
