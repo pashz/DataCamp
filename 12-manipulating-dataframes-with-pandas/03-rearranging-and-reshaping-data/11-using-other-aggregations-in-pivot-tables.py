@@ -21,3 +21,5 @@ count_by_weekday2 = users.pivot_table(index='weekday', aggfunc=len)
 # Verify that the same result is obtained
 print('==========================================')
 print(count_by_weekday1.equals(count_by_weekday2))
+
+# 2026-06-09 update
