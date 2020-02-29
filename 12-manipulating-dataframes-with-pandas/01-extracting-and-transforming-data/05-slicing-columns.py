@@ -29,3 +29,5 @@ right_columns = election.loc[:,'Romney':]
 
 # Print the output of right_columns.head()
 print(right_columns.head())
+
+# 2026-06-09 update
