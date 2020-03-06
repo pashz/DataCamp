@@ -13,3 +13,5 @@ Possible Answers
 # The countries in blue, corresponding to Africa, have both low life expectancy and a low GDP per capita.
 
 # 2026-06-09
+
+# 2026-06-09
