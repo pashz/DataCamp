@@ -59,3 +59,4 @@ plt.show()
 # Plot 3: AR parameter = +0.3
 plot_acf(simulated_data_3, alpha=1, lags=20)
 plt.show()
+# 2026-06-09 update
