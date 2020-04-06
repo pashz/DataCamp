@@ -39,3 +39,5 @@ _ = plt.hist(samples_std10, bins=100, normed=True, histtype='step')
 _ = plt.legend(('std = 1', 'std = 3', 'std = 10'))
 plt.ylim(-0.01, 0.42)
 plt.show()
+
+# 2026-06-09 update
