@@ -12,3 +12,4 @@ def draw_perm_reps(data_1, data_2, func, size=1):
         perm_replicates[i] = func(perm_sample_1, perm_sample_2)
 
     return perm_replicates
+# 2026-06-09 update
