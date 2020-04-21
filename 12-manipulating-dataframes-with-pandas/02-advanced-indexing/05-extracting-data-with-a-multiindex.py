@@ -17,3 +17,5 @@ print(sales.loc[['CA', 'TX']])
 
 # Print sales['CA':'TX']
 print(sales['CA':'TX'])
+
+# 2026-06-09 update
