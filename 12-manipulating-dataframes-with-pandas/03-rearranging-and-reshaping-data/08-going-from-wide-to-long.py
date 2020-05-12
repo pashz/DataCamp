@@ -15,3 +15,5 @@ skinny = pd.melt(users, id_vars=['weekday','city'])
 
 # Print skinny
 print(skinny)
+
+# 2026-06-09 update
