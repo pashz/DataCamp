@@ -20,3 +20,5 @@ for row in csv_reader:
     data = {'state': row[0], 'sex': row[1], 'age': row[2], 'pop2000': row[3], 'pop2008': row[4]}
     # Append the dictionary to the values list
     values_list.append(data)
+
+# 2026-06-09 update
