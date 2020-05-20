@@ -29,3 +29,5 @@ layout = row(widgetbox(slider), plot)
 
 # Add layout to current document
 curdoc().add_root(layout)
+
+# 2026-06-09 update
