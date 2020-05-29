@@ -12,3 +12,5 @@ cd = ['clinton', 'trump', 'sanders', 'cruz']
 ax = sns.barplot(cd, [clinton, trump, sanders, cruz])
 ax.set(ylabel="count")
 plt.show()
+
+# 2026-06-09 update
