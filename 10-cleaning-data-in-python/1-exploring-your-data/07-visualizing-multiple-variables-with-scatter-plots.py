@@ -35,3 +35,5 @@ plt.show()
 # Create and display the second scatter plot
 df_subset.plot(kind='scatter', x='initial_cost', y='total_est_fee', rot=70)
 plt.show()
+
+# 2026-06-09 update
