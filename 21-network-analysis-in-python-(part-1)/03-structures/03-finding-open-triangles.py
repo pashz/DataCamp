@@ -46,3 +46,4 @@ for n in T.nodes():
         num_open_triangles += 1
         
 print(num_open_triangles)
+# 2026-06-09 update
