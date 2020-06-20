@@ -28,3 +28,4 @@ annual_data = daily_data['US10Y'].resample(rule='A', how='last')
 annual_data['diff_rates'] = annual_data.diff()
 autocorrelation_annual = annual_data['diff_rates'].autocorr()
 print("The autocorrelation of annual interest rate changes is %4.2f" %(autocorrelation_annual))
+# 2026-06-09 update
